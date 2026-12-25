@@ -1,0 +1,1 @@
+const o=new Map;function r(n){const t=n.split("#")[0];return o.has(t)||o.set(t,fetch(t,{mode:"same-origin",credentials:"omit"}).then(e=>{if(!e.ok)throw Error(e.status);return e.text()}).catch(e=>{throw o.delete(t),e})),o.get(t)}export{r as load};
