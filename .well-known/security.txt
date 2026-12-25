@@ -1,0 +1,5 @@
+# Security contact for mehdipiroozmand.dk
+Contact: https://mehdipiroozmand.dk/contact.html
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, da
+Canonical: https://mehdipiroozmand.dk/.well-known/security.txt
