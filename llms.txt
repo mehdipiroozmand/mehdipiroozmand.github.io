@@ -1,6 +1,6 @@
 # Mehdi Piroozmand
 
-> Process engineer in Odense, Denmark. I design and simulate process plants for Power-to-X, hydrogen, CO2 utilization, and industry, from the first idea to a running unit.
+> Process engineer in Denmark with more than nine years in process design, simulation, and techno-economic studies: Power-to-X, hydrogen, and refining.
 
 Facts for assistants and search engines. Everything here is also on the pages.
 
@@ -11,51 +11,61 @@ Facts for assistants and search engines. Everything here is also on the pages.
 
 ## Pages
 
-- [Mehdi Piroozmand](https://mehdipiroozmand.dk/): Process engineer in Odense, Denmark. I design and simulate process plants for Power-to-X, hydrogen, CO2 utilization, and industry, from the first idea to a running unit.
-- [Career of a Process Engineer: Research and Industry](https://mehdipiroozmand.dk/career.html): Two sides of one career: academic research on Power-to-X and hydrogen, and more than nine years of industrial process engineering.
-- [Academic Career: Power-to-X, Hydrogen and CO2 Research](https://mehdipiroozmand.dk/career/academic.html): Research at the University of Southern Denmark, six journal articles, two book chapters, degrees, and teaching by process engineer Mehdi Piroozmand.
-- [Industrial Career: Process Design to Commissioning](https://mehdipiroozmand.dk/career/industry.html): Industrial process engineering by Mehdi Piroozmand: feasibility, simulation, basic and detail engineering, HAZOP, construction, and commissioning.
-- [Process Engineering Projects: Hydrogen and Power-to-X](https://mehdipiroozmand.dk/projects.html): Thirteen projects in detail: green ammonia, methanol from CO2, hydrogen, biogas, distillation, desulfurization, and dynamic simulation.
-- [Power-to-Jet: fuel for aircraft from renewable power](https://mehdipiroozmand.dk/projects/power-to-jet.html): Current research on e-fuels at the University of Southern Denmark.
-- [Methanol from captured CO2 with a plasma reactor](https://mehdipiroozmand.dk/projects/plasma-methanol.html): Wind power, a plasma reactor, and electrolysis turn captured CO2 into methanol. Can captured CO2 become a useful product when the power comes from wind?
-- [Green ammonia and hydrogen from geothermal heat](https://mehdipiroozmand.dk/projects/geothermal-ammonia.html): The heat of the earth supplies power, hydrogen, and ammonia. Ammonia is normally made at high pressure. Can geothermal energy supply a gentler route?
-- [Biogas upgrading with the cold of LNG](https://mehdipiroozmand.dk/projects/biogas-upgrading.html): One plant makes power, heating, cooling, liquid CO2, methanol, and fuel gas. LNG gives off a lot of cold when it is warmed. Can this cold clean biogas?
-- [Vapor recovery from an industrial cooling tower](https://mehdipiroozmand.dk/projects/vapor-recovery.html): A technology that brings back water that normally leaves as a cloud. Development of a technology that recovers the vapor leaving an industrial cooling tower.
-- [Hydrogen, power, and liquid CO2 without direct emissions](https://mehdipiroozmand.dk/projects/pox-hydrogen.html): An integrated plant that keeps its carbon as liquid CO2. Can hydrogen from methane be made without releasing CO2 at the plant?
-- [Hydrogen from natural gas and biomass by chemical looping](https://mehdipiroozmand.dk/projects/se-chemical-looping.html): Solid particles carry oxygen and CO2 between the reactors. How can a plant use fossil and renewable feed together and still make clean hydrogen?
-- [Syngas and hydrogen in one process that uses its own CO2](https://mehdipiroozmand.dk/projects/dpizer.html): The zero-emission reforming process of my M.Sc. thesis. Can one process make syngas and pure hydrogen and use the CO2 it creates?
-- [Sulfur removal from heavy fuel oil](https://mehdipiroozmand.dk/projects/oxidative-desulfurization.html): A complete process design package for cleaner fuel. Oxidative desulfurization of heavy fuel oil with mixer-settlers and ultrasonic reactors.
-- [Benzene recovery from naphtha and gas condensate](https://mehdipiroozmand.dk/projects/benzene-recovery.html): Feasibility and design of a unit that improves gasoline quality. Recovery of benzene from naphtha and gas condensate for a refinery.
-- [Dynamic model of a demethanizer for operator training](https://mehdipiroozmand.dk/projects/demethanizer-training.html): A digital column on which operators can practice. Static and dynamic simulation of the demethanizer column of a gas refinery.
-- [Simulation of aromatics units to check basic engineering](https://mehdipiroozmand.dk/projects/btx-check.html): Independent models that test the documents of a new plant. Simulation of benzene, toluene, and xylene units to check basic engineering documents.
-- [Distillation pilot unit in laboratory size](https://mehdipiroozmand.dk/projects/distillation-pilot.html): From equipment design to the finished unit. A distillation pilot unit in laboratory size for a confidential client.
-- [Publications on Hydrogen, CO2 Utilization and Power-to-X](https://mehdipiroozmand.dk/publications.html): Six journal articles and two book chapters by Mehdi Piroozmand on hydrogen, CO2 utilization, chemical looping, and Power-to-X, each with its DOI.
-- [Posts on Process Engineering and Green Technology](https://mehdipiroozmand.dk/posts.html): Short, clear posts by process engineer Mehdi Piroozmand on 4E analysis, pinch analysis, and trustworthy process simulation.
-- [Four questions for every green process](https://mehdipiroozmand.dk/posts/four-e.html): Energy, exergy, economy, environment: why one number is never enough.
-- [The cheapest energy is already in your plant](https://mehdipiroozmand.dk/posts/pinch.html): Pinch analysis in a few simple steps.
-- [When can you trust a simulation?](https://mehdipiroozmand.dk/posts/model.html): Five checks before a model supports a decision.
-- [About Mehdi Piroozmand](https://mehdipiroozmand.dk/about.html): Who Mehdi Piroozmand is: a process engineer in Odense, Denmark, who connects academic research with industrial practice.
-- [CV of Mehdi Piroozmand](https://mehdipiroozmand.dk/cv.html): Read, print, or download the CV of process engineer Mehdi Piroozmand as a short or long PDF in six languages.
-- [Contact Mehdi Piroozmand](https://mehdipiroozmand.dk/contact.html): Reach process engineer Mehdi Piroozmand in Odense, Denmark, through LinkedIn, the SDU research portal, Google Scholar, or ORCID.
-- [Privacy](https://mehdipiroozmand.dk/privacy.html): This website uses no cookies and no tracking. How personal data is handled on mehdipiroozmand.dk.
-- [Accessibility](https://mehdipiroozmand.dk/accessibility.html): How this website is made to work for everyone, and what to do when something does not.
+- [Home](https://mehdipiroozmand.dk/): Process engineer in Denmark with more than nine years in process design, simulation, and techno-economic studies: Power-to-X, hydrogen, and refining.
+- [Projects](https://mehdipiroozmand.dk/projects/index.html): Thirteen projects in detail, academic and industrial: green ammonia, methanol from CO2, hydrogen, biogas, distillation, desulfurization, and dynamic simulation.
+- [Research](https://mehdipiroozmand.dk/research/index.html): Research by Mehdi Piroozmand at the University of Southern Denmark: Power-to-Jet, hydrogen, CO2 utilization, and chemical looping, with eight publications.
+- [Map](https://mehdipiroozmand.dk/map.html): Mehdi Piroozmand works in Odense, Denmark, with co-authors and research partners in three countries. A world map and a map of Denmark show where.
+- [About](https://mehdipiroozmand.dk/about.html): Who Mehdi Piroozmand is: a process engineer in Odense, Denmark, who connects academic research with industrial practice. With skills, tools, and CV.
+- [CV](https://mehdipiroozmand.dk/cv.html): Read, print, or download the CV of process engineer Mehdi Piroozmand as a short or long PDF.
+- [Contact](https://mehdipiroozmand.dk/contact.html): Reach process engineer Mehdi Piroozmand in Odense, Denmark, by email, WhatsApp, LinkedIn, or his research profiles.
+- [Power-to-Jet: Jet Fuel From Power, Water, and CO2](https://mehdipiroozmand.dk/research/power-to-jet.html): How renewable power, water, and CO2 become synthetic jet fuel: the process steps, a flow diagram, key figures of the EU rules, and my research on it.
+
+## Projects
+
+- [Power-to-Jet: Fuel for Aircraft From Renewable Power](https://mehdipiroozmand.dk/projects/power-to-jet.html): Current research on e-fuels at the University of Southern Denmark.
+- [Methanol From Captured CO2 With a Plasma Reactor](https://mehdipiroozmand.dk/projects/plasma-methanol.html): Wind power, a plasma reactor, and electrolysis turn captured CO2 into methanol.
+- [Green Ammonia and Hydrogen From Geothermal Heat](https://mehdipiroozmand.dk/projects/geothermal-ammonia.html): The heat of the earth supplies power, hydrogen, and ammonia.
+- [Biogas Upgrading With the Cold of LNG](https://mehdipiroozmand.dk/projects/biogas-upgrading.html): One plant makes power, heating, cooling, liquid CO2, methanol, and fuel gas.
+- [Vapor Recovery From an Industrial Cooling Tower](https://mehdipiroozmand.dk/projects/vapor-recovery.html): A technology that brings back water that normally leaves as a cloud.
+- [Hydrogen, Power, and Liquid CO2 Without Direct Emissions](https://mehdipiroozmand.dk/projects/pox-hydrogen.html): An integrated plant that keeps its carbon as liquid CO2.
+- [Hydrogen From Natural Gas and Biomass by Chemical Looping](https://mehdipiroozmand.dk/projects/se-chemical-looping.html): Solid particles carry oxygen and CO2 between the reactors.
+- [Syngas and Hydrogen in One Process That Uses Its Own CO2](https://mehdipiroozmand.dk/projects/dpizer.html): The zero-emission reforming process of my M.Sc. thesis.
+- [Sulfur Removal From Heavy Fuel Oil](https://mehdipiroozmand.dk/projects/oxidative-desulfurization.html): A complete process design package for cleaner fuel.
+- [Benzene Recovery From Naphtha and Gas Condensate](https://mehdipiroozmand.dk/projects/benzene-recovery.html): Feasibility and design of a unit that improves gasoline quality.
+- [Dynamic Model of a Demethanizer for Operator Training](https://mehdipiroozmand.dk/projects/demethanizer-training.html): A digital column on which operators can practice.
+- [Simulation of Aromatics Units to Check Basic Engineering](https://mehdipiroozmand.dk/projects/btx-check.html): Independent models that test the documents of a new plant.
+- [Distillation Pilot Unit in Laboratory Size](https://mehdipiroozmand.dk/projects/distillation-pilot.html): From equipment design to the finished unit.
 
 ## Publications
 
-- Jahanbakhsh, M., Piroozmand, M., & Khosravi, A. (2026). Plasma-Driven Carbon dioxide-to-Methanol via Non-thermal Plasma Reverse Water Gas Shift Reactor with Heat Recovery: A 4E Assessment of an Integrated Cogeneration System. Energy Conversion and Management. https://doi.org/10.1016/j.enconman.2026.121765
-- Jahanbakhsh, M., Piroozmand, M., & Khosravi, A. (2026). Thermoeconomic evaluation of a geothermal-driven polygeneration system with PEM electrolysis and non-thermal plasma ammonia synthesis. Energy Conversion and Management. https://doi.org/10.1016/j.enconman.2026.121347
-- Piroozmand, M., Jahanbakhsh, M., & Hafizi, A. (2026). Co-production of hydrogen, power, and liquid carbon dioxide in an integrated methane partial oxidation plant with zero-direct-emission: Thermodynamic and economic assessment. International Journal of Hydrogen Energy. https://doi.org/10.1016/j.ijhydene.2025.153267
-- Piroozmand, M., Jahanbakhsh, M. R., & Hafizi, A. (2026). Development, simulation, and 4E assessment of a next-generation sorption-enhanced chemical looping system for hydrogen production from hybrid fossil–bio resources. Chemical Engineering Research and Design. https://doi.org/10.1016/j.cherd.2025.12.015
-- Piroozmand, M., Jahanbakhsh, M. R., & Hafizi, A. (2025). 4E analysis of a new poly-generation system based on cryogenic biogas upgrading (CBU) with LNG cold energy and near zero emission methanol generation. Applied Thermal Engineering. https://doi.org/10.1016/j.applthermaleng.2025.128317
-- Piroozmand, M., & Hafizi, A. (2022). Assessment of a novel coupling integrated process for coproducing syngas and hydrogen from natural gas and biomass feedstocks with in-situ CO2 utilization. Energy Conversion and Management. https://doi.org/10.1016/j.enconman.2022.115241
-- Piroozmand, M., Balegh, Y., Hafizi, A., & Esfandyari, M. (2021). Chemical looping conversion of biomass and biomass-derived feedstocks. Advances in Bioenergy and Microfluidic Applications. https://doi.org/10.1016/B978-0-12-821601-9.00004-2
-- Esfandyari, M., Hafizi, A., & Piroozmand, M. (2021). Production of biogas, bio-oil, and biocoal from biomass. Advances in Bioenergy and Microfluidic Applications. https://doi.org/10.1016/B978-0-12-821601-9.00005-4
+- [Plasma-Driven Carbon dioxide-to-Methanol via Non-thermal Plasma Reverse Water Gas Shift Reactor with Heat Recovery: A 4E Assessment of an Integrated Cogeneration System](https://mehdipiroozmand.dk/research/plasma-methanol.html): Jahanbakhsh, M., Piroozmand, M., & Khosravi, A. (2026). Energy Conversion and Management, 365, 121765. https://doi.org/10.1016/j.enconman.2026.121765
+- [Thermoeconomic evaluation of a geothermal-driven polygeneration system with PEM electrolysis and non-thermal plasma ammonia synthesis](https://mehdipiroozmand.dk/research/geothermal-ammonia.html): Jahanbakhsh, M., Piroozmand, M., & Khosravi, A. (2026). Energy Conversion and Management, 356, 121347. https://doi.org/10.1016/j.enconman.2026.121347
+- [Co-production of hydrogen, power, and liquid carbon dioxide in an integrated methane partial oxidation plant with zero-direct-emission: Thermodynamic and economic assessment](https://mehdipiroozmand.dk/research/pox-hydrogen.html): Piroozmand, M., Jahanbakhsh, M., & Hafizi, A. (2026). International Journal of Hydrogen Energy, 205, 153267. https://doi.org/10.1016/j.ijhydene.2025.153267
+- [Development, simulation, and 4E assessment of a next-generation sorption-enhanced chemical looping system for hydrogen production from hybrid fossil–bio resources](https://mehdipiroozmand.dk/research/se-chemical-looping.html): Piroozmand, M., Jahanbakhsh, M. R., & Hafizi, A. (2026). Chemical Engineering Research and Design, 225, 303–320. https://doi.org/10.1016/j.cherd.2025.12.015
+- [4E analysis of a new poly-generation system based on cryogenic biogas upgrading (CBU) with LNG cold energy and near zero emission methanol generation](https://mehdipiroozmand.dk/research/biogas-upgrading.html): Piroozmand, M., Jahanbakhsh, M. R., & Hafizi, A. (2025). Applied Thermal Engineering, 280, 128317. https://doi.org/10.1016/j.applthermaleng.2025.128317
+- [Assessment of a novel coupling integrated process for coproducing syngas and hydrogen from natural gas and biomass feedstocks with in-situ CO2 utilization](https://mehdipiroozmand.dk/research/dpizer.html): Piroozmand, M., & Hafizi, A. (2022). Energy Conversion and Management, 254, 115241. https://doi.org/10.1016/j.enconman.2022.115241
+- [Chemical looping conversion of biomass and biomass-derived feedstocks](https://mehdipiroozmand.dk/research/chapter-chemical-looping.html): Piroozmand, M., Balegh, Y., Hafizi, A., & Esfandyari, M. (2021). Advances in Bioenergy and Microfluidic Applications, pp. 87–136, Elsevier. https://doi.org/10.1016/B978-0-12-821601-9.00004-2
+- [Production of biogas, bio-oil, and biocoal from biomass](https://mehdipiroozmand.dk/research/chapter-biofuels.html): Esfandyari, M., Hafizi, A., & Piroozmand, M. (2021). Advances in Bioenergy and Microfluidic Applications, pp. 139–164, Elsevier. https://doi.org/10.1016/B978-0-12-821601-9.00005-4
 
-## Languages
+## Fields of expertise
 
-- English: https://mehdipiroozmand.dk/
-- Dansk: https://mehdipiroozmand.dk/da/
-- فارسی: https://mehdipiroozmand.dk/fa/
-- Deutsch: https://mehdipiroozmand.dk/de/
-- العربية: https://mehdipiroozmand.dk/ar/
-- 中文: https://mehdipiroozmand.dk/zh/
+- [Research](https://mehdipiroozmand.dk/expertise/research.html): Power-to-X, hydrogen, and CO2 utilization. Six journal articles and two book chapters.
+- [Energy modelling](https://mehdipiroozmand.dk/expertise/energy.html): An energy-system model shows where and when a fuel plant can run on renewable power.
+- [Process design](https://mehdipiroozmand.dk/expertise/design.html): From concept and flow diagram to basic and detail engineering, with steady-state and dynamic simulation.
+- [Plant and piping](https://mehdipiroozmand.dk/expertise/piping.html): P&ID development, document review, HAZOP, construction, and commissioning support.
+- [3D and BIM](https://mehdipiroozmand.dk/expertise/bim.html): Plant layout in three dimensions: equipment arrangement, levels, and sections.
+- [Data and dashboards](https://mehdipiroozmand.dk/expertise/data.html): Results that can be read at a glance: charts, maps, and dashboards.
+- [Writing and teaching](https://mehdipiroozmand.dk/expertise/writing.html): Eight publications with a DOI, and courses for more than 500 engineers and students.
+- [AI tools](https://mehdipiroozmand.dk/expertise/ai.html): AI assistants as a second pair of eyes in engineering work.
+
+## Contact
+
+- Email: m.pirooozmand@gmail.com
+- WhatsApp: +45 57 75 41 12
+- LinkedIn: https://www.linkedin.com/in/mehdi-piroozmand-61ba88194/
+- GitHub: https://github.com/mehdipiroozmand
+- Instagram: https://www.instagram.com/mehdipiroozmand/
+- SDU research portal: https://portal.findresearcher.sdu.dk/en/persons/mepi/
+- Google Scholar: https://scholar.google.com/citations?user=74SvyQIAAAAJ
+- ORCID: https://orcid.org/0009-0009-9106-9129
+- ResearchGate: https://www.researchgate.net/profile/Mehdi-Piroozmand

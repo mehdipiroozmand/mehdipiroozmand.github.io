@@ -1,4 +1,4 @@
-# Security contact for mehdipiroozmand.dk
+Contact: mailto:m.pirooozmand@gmail.com
 Contact: https://mehdipiroozmand.dk/contact.html
 Expires: 2027-12-01T00:00:00Z
 Preferred-Languages: en, da
