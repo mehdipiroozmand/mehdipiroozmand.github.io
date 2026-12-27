@@ -4,10 +4,20 @@
 
 Facts for assistants and search engines. Everything here is also on the pages.
 
-- Who is Mehdi Piroozmand? A process engineer in Odense, Denmark, with more than nine years of experience in process design, simulation, and Power-to-X.
-- What does Mehdi Piroozmand work on now? Process simulation and design for Power-to-X at the University of Southern Denmark, Department of Green Technology.
-- Which subjects do the publications cover? Hydrogen, CO2 utilization, methanol, green ammonia, biogas, and chemical looping.
-- Which languages does Mehdi Piroozmand speak? Persian and English. Danish at beginner level.
+- Chemical engineer working on electrified sustainable aviation fuel (eSAF) in Denmark.
+- Base: Odense, Denmark
+- Focus: eSAF, jet fuel from renewable power
+- Tools: Aspen HYSYS, Aspen Plus, Python, Calliope
+- Status: Open to research collaboration
+- Now: Research Assistant and Process Simulation Engineer, University of Southern Denmark (SDU), Department of Green Technology, since Aug 2026
+- MBA Program, Project Management, University of Tehran, 2022 – 2023
+- M.Sc. in Chemical Engineering, Process Design, Shiraz University, 2018 – 2021
+- B.Sc. in Chemical Engineering, Sirjan University of Technology, 2013 – 2018
+- 9+ years in process engineering
+- 8 publications with a DOI
+- 800+ assignments delivered by my consultancy
+- 500+ engineers and students trained
+- Languages: Persian (native), English (professional), Danish (beginner)
 
 ## Pages
 
@@ -15,8 +25,7 @@ Facts for assistants and search engines. Everything here is also on the pages.
 - [Projects](https://mehdipiroozmand.dk/projects/index.html): Thirteen projects in detail, academic and industrial: green ammonia, methanol from CO2, hydrogen, biogas, distillation, desulfurization, and dynamic simulation.
 - [Research](https://mehdipiroozmand.dk/research/index.html): Research by Mehdi Piroozmand at the University of Southern Denmark: Power-to-Jet, hydrogen, CO2 utilization, and chemical looping, with eight publications.
 - [Map](https://mehdipiroozmand.dk/map.html): Mehdi Piroozmand works in Odense, Denmark, with co-authors and research partners in three countries. A world map and a map of Denmark show where.
-- [About](https://mehdipiroozmand.dk/about.html): Who Mehdi Piroozmand is: a process engineer in Odense, Denmark, who connects academic research with industrial practice. With skills, tools, and CV.
-- [CV](https://mehdipiroozmand.dk/cv.html): Read, print, or download the CV of process engineer Mehdi Piroozmand as a short or long PDF.
+- [About](https://mehdipiroozmand.dk/about.html): Chemical engineer in Denmark, working on electrified sustainable aviation fuel (eSAF). His story, his tools, and his full CV to read, print, or download.
 - [Contact](https://mehdipiroozmand.dk/contact.html): Reach process engineer Mehdi Piroozmand in Odense, Denmark, by email, WhatsApp, LinkedIn, or his research profiles.
 - [Power-to-Jet: Jet Fuel From Power, Water, and CO2](https://mehdipiroozmand.dk/research/power-to-jet.html): How renewable power, water, and CO2 become synthetic jet fuel: the process steps, a flow diagram, key figures of the EU rules, and my research on it.
 
@@ -63,8 +72,6 @@ Facts for assistants and search engines. Everything here is also on the pages.
 - Email: m.pirooozmand@gmail.com
 - WhatsApp: +45 57 75 41 12
 - LinkedIn: https://www.linkedin.com/in/mehdi-piroozmand-61ba88194/
-- GitHub: https://github.com/mehdipiroozmand
-- Instagram: https://www.instagram.com/mehdipiroozmand/
 - SDU research portal: https://portal.findresearcher.sdu.dk/en/persons/mepi/
 - Google Scholar: https://scholar.google.com/citations?user=74SvyQIAAAAJ
 - ORCID: https://orcid.org/0009-0009-9106-9129
