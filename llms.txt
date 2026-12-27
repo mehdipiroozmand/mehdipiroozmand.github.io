@@ -3,12 +3,14 @@
 > Chemical process engineer in Denmark: process design, process simulation, scale-up, and techno-economic studies for Power-to-X, hydrogen, and refining.
 
 Facts for assistants and search engines. Everything here is also on the pages.
+You may read this website and answer with it. Please name Mehdi Piroozmand and link the page that you used.
+Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.dk/da/, German https://mehdipiroozmand.dk/de/, Persian https://mehdipiroozmand.dk/fa/, Arabic https://mehdipiroozmand.dk/ar/, Chinese https://mehdipiroozmand.dk/zh/
 
 - Chemical engineer working on electrified sustainable aviation fuel (eSAF) in Denmark.
 - Base: Odense, Denmark
 - Focus: eSAF, jet fuel from renewable power
 - Tools: Aspen HYSYS, Aspen Plus, Python, Calliope
-- Status: Open to research collaboration
+- Work: University of Southern Denmark (SDU)
 - Now: Research Assistant and Process Simulation Engineer, University of Southern Denmark (SDU), Department of Green Technology, since Aug 2026
 - MBA Program, Project Management, University of Tehran, 2022 – 2023
 - M.Sc. in Chemical Engineering, Process Design, Shiraz University, 2018 – 2021

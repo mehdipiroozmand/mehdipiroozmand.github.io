@@ -1,3 +1,4 @@
+# Search engines and AI systems may read every page. Facts in plain text: https://mehdipiroozmand.dk/llms.txt
 User-agent: *
 Allow: /
 
