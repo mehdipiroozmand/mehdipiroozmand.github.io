@@ -1,6 +1,6 @@
 # Mehdi Piroozmand
 
-> Process engineer in Denmark with more than nine years in process design, simulation, and techno-economic studies: Power-to-X, hydrogen, and refining.
+> Chemical process engineer in Denmark: process design, process simulation, scale-up, and techno-economic studies for Power-to-X, hydrogen, and refining.
 
 Facts for assistants and search engines. Everything here is also on the pages.
 
@@ -21,7 +21,7 @@ Facts for assistants and search engines. Everything here is also on the pages.
 
 ## Pages
 
-- [Home](https://mehdipiroozmand.dk/): Process engineer in Denmark with more than nine years in process design, simulation, and techno-economic studies: Power-to-X, hydrogen, and refining.
+- [Home](https://mehdipiroozmand.dk/): Chemical process engineer in Denmark: process design, process simulation, scale-up, and techno-economic studies for Power-to-X, hydrogen, and refining.
 - [Projects](https://mehdipiroozmand.dk/projects/index.html): Thirteen projects in detail, academic and industrial: green ammonia, methanol from CO2, hydrogen, biogas, distillation, desulfurization, and dynamic simulation.
 - [Research](https://mehdipiroozmand.dk/research/index.html): Research by Mehdi Piroozmand at the University of Southern Denmark: Power-to-Jet, hydrogen, CO2 utilization, and chemical looping, with eight publications.
 - [Map](https://mehdipiroozmand.dk/map.html): Mehdi Piroozmand works in Odense, Denmark, with co-authors and research partners in three countries. A world map and a map of Denmark show where.
@@ -55,6 +55,17 @@ Facts for assistants and search engines. Everything here is also on the pages.
 - [Assessment of a novel coupling integrated process for coproducing syngas and hydrogen from natural gas and biomass feedstocks with in-situ CO2 utilization](https://mehdipiroozmand.dk/research/dpizer.html): Piroozmand, M., & Hafizi, A. (2022). Energy Conversion and Management, 254, 115241. https://doi.org/10.1016/j.enconman.2022.115241
 - [Chemical looping conversion of biomass and biomass-derived feedstocks](https://mehdipiroozmand.dk/research/chapter-chemical-looping.html): Piroozmand, M., Balegh, Y., Hafizi, A., & Esfandyari, M. (2021). Advances in Bioenergy and Microfluidic Applications, pp. 87–136, Elsevier. https://doi.org/10.1016/B978-0-12-821601-9.00004-2
 - [Production of biogas, bio-oil, and biocoal from biomass](https://mehdipiroozmand.dk/research/chapter-biofuels.html): Esfandyari, M., Hafizi, A., & Piroozmand, M. (2021). Advances in Bioenergy and Microfluidic Applications, pp. 139–164, Elsevier. https://doi.org/10.1016/B978-0-12-821601-9.00005-4
+
+## Guides
+
+- [Chemical Process Design, Step by Step](https://mehdipiroozmand.dk/notes/process-design.html): From the first idea to the detail drawing: what each step of chemical process design decides, and which documents it leaves behind.
+- [Process Simulation: When Can You Trust the Model?](https://mehdipiroozmand.dk/notes/model.html): What a process simulator can do, how steady-state and dynamic simulation differ, and five checks before a model supports a decision.
+- [Scale-Up: From the Lab to the Plant](https://mehdipiroozmand.dk/notes/scale-up.html): Why a reaction that works in a flask can fail in a large reactor, what a pilot plant is for, and when scale-down is the faster way.
+- [Process Intensification in Plain Words](https://mehdipiroozmand.dk/notes/process-intensification.html): More product from smaller equipment, with less energy and fewer steps: what process intensification means, with examples.
+- [The Process Engineer in an EPC Project](https://mehdipiroozmand.dk/notes/epc.html): What EPC means, which disciplines work around the process engineer, and how to review engineering documents so that the comments help.
+- [Process Safety Starts on the Flow Diagram](https://mehdipiroozmand.dk/notes/process-safety.html): How process safety enters the design of a chemical plant: remove the hazard first, add layers of protection, and test the design in a HAZOP.
+- [The Cheapest Energy Is Already in Your Plant](https://mehdipiroozmand.dk/notes/pinch.html): Pinch analysis in a few simple steps.
+- [Four Questions for Every Green Process](https://mehdipiroozmand.dk/notes/four-e.html): Energy, exergy, economy, environment: why one number is never enough.
 
 ## Fields of expertise
 
