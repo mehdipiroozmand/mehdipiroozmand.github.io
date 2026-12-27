@@ -50,7 +50,7 @@ Facts for assistants and search engines. Everything here is also on the pages.
 ## Fields of expertise
 
 - [Research](https://mehdipiroozmand.dk/expertise/research.html): Power-to-X, hydrogen, and CO2 utilization. Six journal articles and two book chapters.
-- [Energy modelling](https://mehdipiroozmand.dk/expertise/energy.html): An energy-system model shows where and when a fuel plant can run on renewable power.
+- [Energy modeling](https://mehdipiroozmand.dk/expertise/energy.html): An energy-system model shows where and when a fuel plant can run on renewable power.
 - [Process design](https://mehdipiroozmand.dk/expertise/design.html): From concept and flow diagram to basic and detail engineering, with steady-state and dynamic simulation.
 - [Plant and piping](https://mehdipiroozmand.dk/expertise/piping.html): P&ID development, document review, HAZOP, construction, and commissioning support.
 - [3D and BIM](https://mehdipiroozmand.dk/expertise/bim.html): Plant layout in three dimensions: equipment arrangement, levels, and sections.
