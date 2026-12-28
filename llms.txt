@@ -33,19 +33,27 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 
 ## Projects
 
-- [Power-to-Jet: Fuel for Aircraft From Renewable Power](https://mehdipiroozmand.dk/projects/power-to-jet.html): Current research on e-fuels at the University of Southern Denmark.
+- [Power-to-Jet: Fuel for Aircraft From Renewable Power](https://mehdipiroozmand.dk/projects/power-to-jet.html): Wind power, water, and CO2 become jet fuel. This is my current research at the University of Southern Denmark.
 - [Methanol From Captured CO2 With a Plasma Reactor](https://mehdipiroozmand.dk/projects/plasma-methanol.html): Wind power, a plasma reactor, and electrolysis turn captured CO2 into methanol.
 - [Green Ammonia and Hydrogen From Geothermal Heat](https://mehdipiroozmand.dk/projects/geothermal-ammonia.html): The heat of the earth supplies power, hydrogen, and ammonia.
 - [Biogas Upgrading With the Cold of LNG](https://mehdipiroozmand.dk/projects/biogas-upgrading.html): One plant makes power, heating, cooling, liquid CO2, methanol, and fuel gas.
 - [Vapor Recovery From an Industrial Cooling Tower](https://mehdipiroozmand.dk/projects/vapor-recovery.html): A technology that brings back water that normally leaves as a cloud.
 - [Hydrogen, Power, and Liquid CO2 Without Direct Emissions](https://mehdipiroozmand.dk/projects/pox-hydrogen.html): An integrated plant that keeps its carbon as liquid CO2.
 - [Hydrogen From Natural Gas and Biomass by Chemical Looping](https://mehdipiroozmand.dk/projects/se-chemical-looping.html): Solid particles carry oxygen and CO2 between the reactors.
-- [Syngas and Hydrogen in One Process That Uses Its Own CO2](https://mehdipiroozmand.dk/projects/dpizer.html): The zero-emission reforming process of my M.Sc. thesis.
+- [Syngas and Hydrogen in One Process That Uses Its Own CO2](https://mehdipiroozmand.dk/projects/dpizer.html): Five reactors in a ring share the same solid particles. This is the process of my M.Sc. thesis.
 - [Sulfur Removal From Heavy Fuel Oil](https://mehdipiroozmand.dk/projects/oxidative-desulfurization.html): A complete process design package for cleaner fuel.
 - [Benzene Recovery From Naphtha and Gas Condensate](https://mehdipiroozmand.dk/projects/benzene-recovery.html): Feasibility and design of a unit that improves gasoline quality.
 - [Dynamic Model of a Demethanizer for Operator Training](https://mehdipiroozmand.dk/projects/demethanizer-training.html): A digital column on which operators can practice.
 - [Simulation of Aromatics Units to Check Basic Engineering](https://mehdipiroozmand.dk/projects/btx-check.html): Independent models that test the documents of a new plant.
 - [Distillation Pilot Unit in Laboratory Size](https://mehdipiroozmand.dk/projects/distillation-pilot.html): From equipment design to the finished unit.
+
+## Projects by tool
+
+- [Aspen HYSYS](https://mehdipiroozmand.dk/projects/tools/hysys.html): Power-to-Jet: Fuel for Aircraft From Renewable Power, Methanol From Captured CO2 With a Plasma Reactor, Green Ammonia and Hydrogen From Geothermal Heat, Biogas Upgrading With the Cold of LNG, Hydrogen, Power, and Liquid CO2 Without Direct Emissions, Benzene Recovery From Naphtha and Gas Condensate
+- [Aspen Plus](https://mehdipiroozmand.dk/projects/tools/aspen-plus.html): Power-to-Jet: Fuel for Aircraft From Renewable Power, Hydrogen From Natural Gas and Biomass by Chemical Looping, Syngas and Hydrogen in One Process That Uses Its Own CO2, Dynamic Model of a Demethanizer for Operator Training
+- [Aspen EDR, HTRI](https://mehdipiroozmand.dk/projects/tools/exchangers.html): Power-to-Jet: Fuel for Aircraft From Renewable Power
+- [Python, Fortran, MATLAB](https://mehdipiroozmand.dk/projects/tools/code.html): Methanol From Captured CO2 With a Plasma Reactor, Green Ammonia and Hydrogen From Geothermal Heat, Biogas Upgrading With the Cold of LNG, Hydrogen, Power, and Liquid CO2 Without Direct Emissions
+- [Feasibility studies and economic evaluation](https://mehdipiroozmand.dk/projects/tools/economics.html): Methanol From Captured CO2 With a Plasma Reactor, Green Ammonia and Hydrogen From Geothermal Heat, Biogas Upgrading With the Cold of LNG, Vapor Recovery From an Industrial Cooling Tower, Hydrogen, Power, and Liquid CO2 Without Direct Emissions, Hydrogen From Natural Gas and Biomass by Chemical Looping, Benzene Recovery From Naphtha and Gas Condensate
 
 ## Publications
 
