@@ -4525,6 +4525,7 @@ void main(){
 uniform float uShow, uDay, uRise; varying vec3 vN; varying vec3 vW;
 void main(){
   float top = step(.5, vN.y), near = smoothstep(120., 30., length(vW.xz));
+  near *= smoothstep(50., 30., vW.z) * smoothstep(-58., -44., vW.z) * smoothstep(-56., -44., vW.x) * smoothstep(64., 48., vW.x);      // the neighbors fade out before the map ends: no straight edge
   vec3 night = mix(vec3(.05, .2, .24) * (.6 + .4 * vN.z), vec3(.006, .02, .026), top) * mix(.8, 1., uRise);
   vec3 day = mix(vec3(.1, .32, .42), vec3(.6, .68, .73), top) * mix(1.12, 1., uRise);
   gl_FragColor = vec4(mix(night, day, uDay), uShow * mix(.75 * near, 1., uRise));
