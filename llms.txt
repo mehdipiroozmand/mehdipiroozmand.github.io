@@ -88,6 +88,36 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 - [Writing and teaching](https://mehdipiroozmand.dk/expertise/writing.html): Eight publications with a DOI, and courses for more than 500 engineers and students.
 - [AI tools](https://mehdipiroozmand.dk/expertise/ai.html): AI assistants as a second pair of eyes in engineering work.
 
+## Skills
+
+- [Power-to-X and E-Fuels](https://mehdipiroozmand.dk/expertise/power-to-x.html): Renewable power becomes hydrogen, methanol, ammonia, or jet fuel. My projects in Power-to-X, the method, and the tools behind them.
+- [Hydrogen Production](https://mehdipiroozmand.dk/expertise/hydrogen-production.html): Hydrogen from water, natural gas, or biomass: electrolysis, partial oxidation, and chemical looping in my projects and publications.
+- [CO2 Capture and Utilization](https://mehdipiroozmand.dk/expertise/co2-capture.html): CO2 is separated from a gas and used again for methanol, syngas, or as a liquid. My projects, publications, and the method.
+- [Chemical Looping](https://mehdipiroozmand.dk/expertise/chemical-looping.html): Solid particles carry oxygen and CO2 between reactors, so fuel and air never mix. My M.Sc. thesis, two articles, and a book chapter.
+- [4E Analysis: Energy, Exergy, Economy, Environment](https://mehdipiroozmand.dk/expertise/four-e-analysis.html): Energy, exergy, economy, and environment in one study: how a 4E analysis judges a process, and the projects in which I used it.
+- [Energy-System Modeling](https://mehdipiroozmand.dk/expertise/energy-system-modeling.html): An energy-system model finds the right size of wind farm, electrolyzer, and storage for a fuel plant. Method, tools, and my projects.
+- [Process Optimization](https://mehdipiroozmand.dk/expertise/optimization.html): A process model finds a better operating point before anybody turns a valve. My optimization projects in refining, gas, and glycol units.
+- [Techno-Economic Analysis](https://mehdipiroozmand.dk/expertise/techno-economics.html): What one tonne of product costs, and what changes that price the most: investment, energy, cash flow, and sensitivity in my projects.
+- [Conceptual Process Design](https://mehdipiroozmand.dk/expertise/conceptual-design.html): Which route, which size, and which main units: how a process concept is made, and the plants and packages I have designed.
+- [Process Simulation](https://mehdipiroozmand.dk/expertise/process-simulation.html): Steady-state and dynamic process simulation in Aspen HYSYS and Aspen Plus: aromatics, glycols, gas, and fuels. My models and the method.
+- [Heat Integration and Pinch Analysis](https://mehdipiroozmand.dk/expertise/heat-integration.html): Pinch analysis shows how much heat a plant can use twice. My projects with heat recovery, LNG cold, and heat exchanger design.
+- [Feasibility Studies](https://mehdipiroozmand.dk/expertise/feasibility-studies.html): Should the plant be built? Market, process, investment, and cash flow in one study. My feasibility studies in refining and water recovery.
+- [P&ID Development and Review](https://mehdipiroozmand.dk/expertise/p-and-id.html): The P&ID shows every pipe, valve, and instrument of a plant. How I develop and review P&IDs, with projects for new units.
+- [Piping Engineering](https://mehdipiroozmand.dk/expertise/piping-engineering.html): Line size, material, route, and supports: how process data become pipes. My work on a transfer pipeline, reviews, and a pilot unit.
+- [Storage Tanks to API 650](https://mehdipiroozmand.dk/expertise/storage-tanks.html): How a storage tank to API 650 is designed: volume, shell, roof, vents, and fire protection. My tank work for a new aromatics plant.
+- [HAZOP: Hazard and Operability Study](https://mehdipiroozmand.dk/expertise/hazop.html): HAZOP in process plants: how the study works, and my part as client representative in the sessions for four units of a new plant.
+- [Commissioning and Start-Up](https://mehdipiroozmand.dk/expertise/commissioning.html): From finished construction to a running plant: tests, first feed, and operator training. My work on a revamp, a new unit, and a furnace.
+- [As-Built 3D Plant Model](https://mehdipiroozmand.dk/expertise/as-built-3d-model.html): An as-built 3D model shows what really stands on the site. My model of a process plant in Revit, and how such a model is made.
+- [3D Design of Equipment Rooms](https://mehdipiroozmand.dk/expertise/equipment-rooms.html): Motor and equipment rooms in 3D: space for service, air, pipes, and cables. My design work of 2020 and the method.
+- [Plant Layout](https://mehdipiroozmand.dk/expertise/plant-layout.html): Where equipment stands decides safety, pipe length, and operation. How a plant layout is made, with my 3D plant as an example.
+- [Data Visualization](https://mehdipiroozmand.dk/expertise/data-visualization.html): Charts, Sankey diagrams, and flow diagrams that answer one question at a glance. How I show engineering results, with examples.
+- [Maps for Energy Projects](https://mehdipiroozmand.dk/expertise/maps.html): A map shows what a table hides: distance, wind, ports, and pipelines. The maps on this website, and how a clear map is made.
+- [Dashboards for Engineering](https://mehdipiroozmand.dk/expertise/dashboards.html): One page that shows the state of a plant or a project. What a useful dashboard needs, and interactive examples on this website.
+- [Scientific Writing](https://mehdipiroozmand.dk/expertise/scientific-writing.html): Six journal articles and two book chapters on hydrogen, CO2 utilization, and Power-to-X. How a paper is made, and the full list.
+- [Teaching and Training](https://mehdipiroozmand.dk/expertise/teaching.html): Courses in Aspen HYSYS, Aspen Plus, piping, PDMS, and P&ID development for more than 500 engineers and students since 2019.
+- [Technical Reports and Document Review](https://mehdipiroozmand.dk/expertise/technical-reports.html): Study reports, process design packages, and clear comments on engineering documents: what a useful report needs, and my work.
+- [AI-Assisted Engineering](https://mehdipiroozmand.dk/expertise/ai-assisted-engineering.html): AI tools write first versions and check them, the engineer decides. How they help in process engineering, and which rules keep the result reliable.
+
 ## Contact
 
 - Email: m.pirooozmand@gmail.com
