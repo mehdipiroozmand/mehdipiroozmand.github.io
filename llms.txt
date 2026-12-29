@@ -46,6 +46,7 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 - [Dynamic Model of a Demethanizer for Operator Training](https://mehdipiroozmand.dk/projects/demethanizer-training.html): A digital column on which operators can practice.
 - [Simulation of Aromatics Units to Check Basic Engineering](https://mehdipiroozmand.dk/projects/btx-check.html): Independent models that test the documents of a new plant.
 - [Distillation Pilot Unit in Laboratory Size](https://mehdipiroozmand.dk/projects/distillation-pilot.html): From equipment design to the finished unit.
+- [Storage Tank Design to API 650 With AMETank](https://mehdipiroozmand.dk/projects/storage-tank.html): From the liquid level to the thickness of every plate, with a worked example.
 
 ## Projects by tool
 
@@ -54,6 +55,7 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 - [Aspen EDR, HTRI](https://mehdipiroozmand.dk/projects/tools/exchangers.html): Power-to-Jet: Fuel for Aircraft From Renewable Power
 - [Python, Fortran, MATLAB](https://mehdipiroozmand.dk/projects/tools/code.html): Methanol From Captured CO2 With a Plasma Reactor, Green Ammonia and Hydrogen From Geothermal Heat, Biogas Upgrading With the Cold of LNG, Hydrogen, Power, and Liquid CO2 Without Direct Emissions
 - [Feasibility studies and economic evaluation](https://mehdipiroozmand.dk/projects/tools/economics.html): Methanol From Captured CO2 With a Plasma Reactor, Green Ammonia and Hydrogen From Geothermal Heat, Biogas Upgrading With the Cold of LNG, Vapor Recovery From an Industrial Cooling Tower, Hydrogen, Power, and Liquid CO2 Without Direct Emissions, Hydrogen From Natural Gas and Biomass by Chemical Looping, Benzene Recovery From Naphtha and Gas Condensate
+- [AMETank](https://mehdipiroozmand.dk/projects/tools/ametank.html): Storage Tank Design to API 650 With AMETank
 
 ## Publications
 
