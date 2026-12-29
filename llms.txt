@@ -19,7 +19,7 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 - 8 publications with a DOI
 - 800+ assignments delivered by my consultancy
 - 500+ engineers and students trained
-- Languages: Persian (native), English (professional), Danish (beginner)
+- Languages: Persian (native), English (professional)
 
 ## Pages
 
@@ -107,7 +107,7 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 - [P&ID Development and Review](https://mehdipiroozmand.dk/expertise/p-and-id.html): The P&ID shows every pipe, valve, and instrument of a plant. How I develop and review P&IDs, with projects for new units.
 - [Piping Engineering](https://mehdipiroozmand.dk/expertise/piping-engineering.html): Line size, material, route, and supports: how process data become pipes. My work on a transfer pipeline, reviews, and a pilot unit.
 - [Storage Tanks to API 650](https://mehdipiroozmand.dk/expertise/storage-tanks.html): How a storage tank to API 650 is designed: volume, shell, roof, vents, and fire protection. My tank work for a new aromatics plant.
-- [HAZOP: Hazard and Operability Study](https://mehdipiroozmand.dk/expertise/hazop.html): HAZOP in process plants: how the study works, and my part as client representative in the sessions for four units of a new plant.
+- [HAZOP: Hazard and Operability Study](https://mehdipiroozmand.dk/expertise/hazop.html): HAZOP in process plants: how the study works, and my part in the sessions for four units of a new plant.
 - [Commissioning and Start-Up](https://mehdipiroozmand.dk/expertise/commissioning.html): From finished construction to a running plant: tests, first feed, and operator training. My work on a revamp, a new unit, and a furnace.
 - [As-Built 3D Plant Model](https://mehdipiroozmand.dk/expertise/as-built-3d-model.html): An as-built 3D model shows what really stands on the site. My model of a process plant in Revit, and how such a model is made.
 - [3D Design of Equipment Rooms](https://mehdipiroozmand.dk/expertise/equipment-rooms.html): Motor and equipment rooms in 3D: space for service, air, pipes, and cables. My design work of 2020 and the method.
