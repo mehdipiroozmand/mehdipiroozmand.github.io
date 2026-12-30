@@ -30,7 +30,6 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 - [About](https://mehdipiroozmand.dk/about.html): Chemical engineer in Denmark, working on electrified sustainable aviation fuel (eSAF). His story, his tools, and his full CV to read, print, or download.
 - [Contact](https://mehdipiroozmand.dk/contact.html): Reach process engineer Mehdi Piroozmand in Odense, Denmark, by email, WhatsApp, LinkedIn, or his research profiles.
 - [Power-to-Jet: Jet Fuel From Power, Water, and CO2](https://mehdipiroozmand.dk/research/power-to-jet.html): How renewable power, water, and CO2 become synthetic jet fuel: the process steps, a flow diagram, key figures of the EU rules, and my research on it.
-- [Site guide](https://mehdipiroozmand.dk/guide.html): A map of the whole website: every project, paper, guide, and skill in its order, and the shortest way to the page that answers your question.
 
 ## Projects
 
