@@ -24,31 +24,32 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 ## Pages
 
 - [Home](https://mehdipiroozmand.dk/): Chemical process engineer in Denmark: process design, process simulation, scale-up, and techno-economic studies for Power-to-X, hydrogen, and refining.
-- [Projects](https://mehdipiroozmand.dk/projects/index.html): Thirteen projects in detail, academic and industrial: green ammonia, methanol from CO2, hydrogen, biogas, distillation, desulfurization, and dynamic simulation.
+- [Projects](https://mehdipiroozmand.dk/projects/index.html): Thirty projects in detail, academic and industrial: CO2 capture, methanol, green ammonia, hydrogen, biofuels, desalination, distillation, and desulfurization.
 - [Research](https://mehdipiroozmand.dk/research/index.html): Research by Mehdi Piroozmand at the University of Southern Denmark: Power-to-Jet, hydrogen, CO2 utilization, and chemical looping, with eight publications.
 - [Map](https://mehdipiroozmand.dk/map.html): Mehdi Piroozmand works in Odense, Denmark, with co-authors and research partners in three countries. A world map and a map of Denmark show where.
 - [About](https://mehdipiroozmand.dk/about.html): Chemical engineer in Denmark, working on electrified sustainable aviation fuel (eSAF). His story, his tools, and his full CV to read, print, or download.
 - [Contact](https://mehdipiroozmand.dk/contact.html): Reach process engineer Mehdi Piroozmand in Odense, Denmark, by email, WhatsApp, LinkedIn, or his research profiles.
 - [Power-to-Jet: Jet Fuel From Power, Water, and CO2](https://mehdipiroozmand.dk/research/power-to-jet.html): How renewable power, water, and CO2 become synthetic jet fuel: the process steps, a flow diagram, key figures of the EU rules, and my research on it.
+- [Site guide](https://mehdipiroozmand.dk/guide.html): A map of the whole website: every project, paper, guide, and skill in its order, and the shortest way to the page that answers your question.
 
 ## Projects
 
-- [CO2 Capture in a Microalgae Photobioreactor](https://mehdipiroozmand.dk/projects/microalgae.html): A pilot photobioreactor that binds flue CO2 into algae biomass, modeled in Aspen Plus and costed for a city park.
-- [Bioethanol From Lignocellulosic Biomass](https://mehdipiroozmand.dk/projects/bioethanol.html): Ten tons an hour of agricultural residue to fuel-grade ethanol, modeled in Aspen Plus and checked against SuperPro Designer.
+- [CO2 Capture in a Microalgae Photobioreactor](https://mehdipiroozmand.dk/projects/microalgae.html): A pilot photobioreactor that binds the CO2 of ambient air into algae biomass, modeled in Aspen Plus and costed for a city park.
+- [Bioethanol From Lignocellulosic Biomass](https://mehdipiroozmand.dk/projects/bioethanol.html): Fuel-grade ethanol from ten tons of agricultural residue per hour, modeled in Aspen Plus and checked against SuperPro Designer.
 - [Bio-Oil From Sugarcane Bagasse](https://mehdipiroozmand.dk/projects/bio-oil.html): Fast pyrolysis of bagasse with a circulating iron oxide heat carrier, modeled in Aspen Plus with the full energy balance.
 - [Biodiesel From Vegetable Oil](https://mehdipiroozmand.dk/projects/biodiesel.html): Alkali-catalyzed transesterification to a 99.7 % methyl ester product, with glycerol recovery, modeled in Aspen Plus.
-- [Biogas From Organic Waste](https://mehdipiroozmand.dk/projects/organic-waste.html): Anaerobic digestion of slurry, food waste and straw, modeled on the ADM1 framework, with the Danish picture around it.
-- [Hydrogen From Biogas by Reforming and PSA](https://mehdipiroozmand.dk/projects/biogas-hydrogen.html): Steam reforming of raw biogas with shift and pressure swing adsorption, modeled end to end in Aspen Plus.
-- [Power and Hydrogen From Biomass](https://mehdipiroozmand.dk/projects/biomass-power.html): Combustion for heat and power against two-stage gasification for hydrogen, compared on one basis.
-- [Butanol by Two-Stage Fermentation](https://mehdipiroozmand.dk/projects/butanol.html): The ABE route to a drop-in fuel, with the separation problem that decides its economics.
+- [Biogas From Organic Waste](https://mehdipiroozmand.dk/projects/organic-waste.html): Anaerobic digestion of slurry, food waste, and straw, modeled on the ADM1 framework and placed in the context of the Danish CO2 supply.
+- [Hydrogen From Biogas by Reforming and PSA](https://mehdipiroozmand.dk/projects/biogas-hydrogen.html): Steam reforming of raw biogas with shift and pressure swing adsorption, modeled as a complete process in Aspen Plus.
+- [Power and Hydrogen From Biomass](https://mehdipiroozmand.dk/projects/biomass-power.html): Combustion for heat and power and two-stage gasification for hydrogen, compared on the same basis.
+- [Butanol by Two-Stage Fermentation](https://mehdipiroozmand.dk/projects/butanol.html): The ABE route to a drop-in fuel, with a comparison of the separation methods that determine its economics.
 - [Activated Carbon and Gas From Olive Kernels](https://mehdipiroozmand.dk/projects/olive-carbon.html): Gasification and steam activation of olive stones, modeled in Aspen Plus, with the carbon yield and the activation conditions.
-- [CO2 Capture With Amine Solvents](https://mehdipiroozmand.dk/projects/amine-capture.html): Absorption and stripping with MEA, piperazine blends and MDEA, simulated, costed and taught.
+- [CO2 Capture With Amine Solvents](https://mehdipiroozmand.dk/projects/amine-capture.html): Absorption and stripping with MEA, piperazine blends, and MDEA. I have simulated, costed, and taught this process.
 - [CO2 From Gas Mixtures by Adsorption](https://mehdipiroozmand.dk/projects/co2-adsorption.html): A six-step vacuum swing cycle on a fixed bed, modeled in Aspen Adsorption with a fitted multicomponent isotherm.
-- [Methanol From CO2 and Hydrogen](https://mehdipiroozmand.dk/projects/co2-methanol.html): Direct hydrogenation of captured CO2 at 73 bar, with recycle, distillation and the full electricity cost.
-- [CO2 Separation in a Membrane Contactor With Ionic Liquids](https://mehdipiroozmand.dk/projects/membrane-contactor.html): A hollow fiber contactor modeled in COMSOL: the reaction front along the fiber and what wetting does to it.
-- [Water Desalination](https://mehdipiroozmand.dk/projects/desalination.html): Reverse osmosis and membrane distillation, with the thermodynamic floor that every seawater plant is measured against.
-- [Fuel Oil From Plastic Waste by Pyrolysis](https://mehdipiroozmand.dk/projects/plastic-pyrolysis.html): Thermal cracking of mixed polyolefin waste into a liquid, with the contaminants that decide whether a refinery will take it.
-- [Flare Gas Recovery With CO2 Liquefaction](https://mehdipiroozmand.dk/projects/flare-recovery.html): A recovery ladder that leaves the flare for emergencies only, with heat recovery and liquid CO2 from what still has to burn.
+- [Methanol From CO2 and Hydrogen](https://mehdipiroozmand.dk/projects/co2-methanol.html): Direct hydrogenation of captured CO2 at 73 bar, with recycle, distillation, and the full electricity cost.
+- [CO2 Separation in a Membrane Contactor With Ionic Liquids](https://mehdipiroozmand.dk/projects/membrane-contactor.html): A hollow fiber contactor modeled in COMSOL, with the reaction along the fiber and the effect of pore wetting.
+- [Water Desalination](https://mehdipiroozmand.dk/projects/desalination.html): Reverse osmosis and membrane distillation, compared with the thermodynamic minimum energy for seawater.
+- [Fuel Oil From Plastic Waste by Pyrolysis](https://mehdipiroozmand.dk/projects/plastic-pyrolysis.html): Thermal cracking of mixed polyolefin waste to a liquid, with a review of the contaminants that limit its use in a refinery.
+- [Flare Gas Recovery With CO2 Liquefaction](https://mehdipiroozmand.dk/projects/flare-recovery.html): A recovery scheme that keeps the flare for emergencies only, with heat recovery and liquid CO2 from the gas that still has to be burned.
 - [Power-to-Jet: Fuel for Aircraft From Renewable Power](https://mehdipiroozmand.dk/projects/power-to-jet.html): Wind power, water, and CO2 become jet fuel. This is my current research at the University of Southern Denmark.
 - [Methanol From Captured CO2 With a Plasma Reactor](https://mehdipiroozmand.dk/projects/plasma-methanol.html): Wind power, a plasma reactor, and electrolysis turn captured CO2 into methanol.
 - [Green Ammonia and Hydrogen From Geothermal Heat](https://mehdipiroozmand.dk/projects/geothermal-ammonia.html): The heat of the earth supplies power, hydrogen, and ammonia.
