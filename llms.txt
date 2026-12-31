@@ -111,6 +111,10 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 
 ## Guides
 
+- [Distillation Step by Step: The McCabe–Thiele Method](https://mehdipiroozmand.dk/notes/distillation-mccabe-thiele.html): Stages, reflux, and feed tray of a distillation column on one live diagram that you can move.
+- [BFD, PFD, and P&ID: One Plant, Three Drawings](https://mehdipiroozmand.dk/notes/bfd-pfd-pid.html): One small plant drawn three times, the question that each drawing answers, and a tool that reads the tags on a P&ID.
+- [Heat Exchanger Sizing With the LMTD Method](https://mehdipiroozmand.dk/notes/heat-exchanger-lmtd.html): From four temperatures to square meters: the log mean temperature difference, the correction factor, and usual U values.
+- [What Is Process Simulation, and How Does It Work?](https://mehdipiroozmand.dk/notes/what-is-process-simulation.html): What a simulator does, which data it needs, and how it closes a loop, with a small flowsheet that calculates itself.
 - [Chemical Process Design, Step by Step](https://mehdipiroozmand.dk/notes/process-design.html): From the first idea to the detail drawing: what each step of chemical process design decides, and which documents it leaves behind.
 - [Process Simulation: When Can You Trust the Model?](https://mehdipiroozmand.dk/notes/model.html): What a process simulator can do, how steady-state and dynamic simulation differ, and five checks before a model supports a decision.
 - [Scale-Up: From the Lab to the Plant](https://mehdipiroozmand.dk/notes/scale-up.html): Why a reaction that works in a flask can fail in a large reactor, what a pilot plant is for, and when scale-down is the faster way.
