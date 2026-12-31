@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="da-DK">
+<title>Artikler af Mehdi Piroozmand</title>
+<subtitle>Korte svar på spørgsmål, som ingeniører skriver i en søgemaskine: sammenligninger, tendenser og forklaringer med en tegning, en beregning og alle kilder.</subtitle>
+<link href="https://mehdipiroozmand.dk/da/articles/index.html"/>
+<link rel="self" type="application/atom+xml" href="https://mehdipiroozmand.dk/da/articles/feed.xml"/>
+<id>https://mehdipiroozmand.dk/da/articles/index.html</id>
+<updated>2026-12-31T00:00:00+01:00</updated>
+<author><name>Mehdi Piroozmand</name><uri>https://mehdipiroozmand.dk/da/about.html</uri></author>
+<entry><title>Livscyklusvurdering (LCA) og procesteknik: forskel og samspil</title><link href="https://mehdipiroozmand.dk/da/articles/process-engineering-vs-life-cycle-assessment.html"/><id>https://mehdipiroozmand.dk/da/articles/process-engineering-vs-life-cycle-assessment.html</id><published>2026-12-31T00:00:00+01:00</published><updated>2026-12-31T00:00:00+01:00</updated><category term="lca" label="Livscyklusvurdering"/><summary>Hvad de hver især gør, hvor de mødes, og hvordan et anlægs strømtabel bliver til en livscyklusopgørelse.</summary></entry>
+</feed>

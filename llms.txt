@@ -124,6 +124,10 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 - [The Cheapest Energy Is Already in Your Plant](https://mehdipiroozmand.dk/notes/pinch.html): Pinch analysis in a few simple steps.
 - [Four Questions for Every Green Process](https://mehdipiroozmand.dk/notes/four-e.html): Energy, exergy, economy, environment: why one number is never enough.
 
+## Articles
+
+- [Process Engineering vs. Life Cycle Assessment (LCA)](https://mehdipiroozmand.dk/articles/process-engineering-vs-life-cycle-assessment.html): What each of them does, where they meet, and how the stream table of a plant becomes a life cycle inventory.
+
 ## Fields of expertise
 
 - [Research](https://mehdipiroozmand.dk/expertise/research.html): Power-to-X, hydrogen, and CO2 utilization. Six journal articles and two book chapters.

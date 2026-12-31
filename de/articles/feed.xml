@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de-DE">
+<title>Artikel von Mehdi Piroozmand</title>
+<subtitle>Kurze Antworten auf Fragen, die Ingenieure in eine Suchmaschine tippen: Vergleiche, Trends und Erklärungen, mit Zeichnung, Rechnung und allen Quellen.</subtitle>
+<link href="https://mehdipiroozmand.dk/de/articles/index.html"/>
+<link rel="self" type="application/atom+xml" href="https://mehdipiroozmand.dk/de/articles/feed.xml"/>
+<id>https://mehdipiroozmand.dk/de/articles/index.html</id>
+<updated>2026-12-31T00:00:00+01:00</updated>
+<author><name>Mehdi Piroozmand</name><uri>https://mehdipiroozmand.dk/de/about.html</uri></author>
+<entry><title>Verfahrenstechnik und Ökobilanz (LCA) im Vergleich</title><link href="https://mehdipiroozmand.dk/de/articles/process-engineering-vs-life-cycle-assessment.html"/><id>https://mehdipiroozmand.dk/de/articles/process-engineering-vs-life-cycle-assessment.html</id><published>2026-12-31T00:00:00+01:00</published><updated>2026-12-31T00:00:00+01:00</updated><category term="lca" label="Ökobilanz"/><summary>Was beide leisten, wo sie sich treffen und wie aus der Stoffstromtabelle einer Anlage eine Sachbilanz wird.</summary></entry>
+</feed>

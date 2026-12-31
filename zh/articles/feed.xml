@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hans">
+<title>Mehdi Piroozmand 的文章</title>
+<subtitle>工程师常在搜索引擎里输入的问题，在这里有简短的回答：比较、趋势和讲解，配有示意图、计算和全部参考文献。</subtitle>
+<link href="https://mehdipiroozmand.dk/zh/articles/index.html"/>
+<link rel="self" type="application/atom+xml" href="https://mehdipiroozmand.dk/zh/articles/feed.xml"/>
+<id>https://mehdipiroozmand.dk/zh/articles/index.html</id>
+<updated>2026-12-31T00:00:00+01:00</updated>
+<author><name>Mehdi Piroozmand</name><uri>https://mehdipiroozmand.dk/zh/about.html</uri></author>
+<entry><title>工艺工程与生命周期评价（LCA）：区别与联系</title><link href="https://mehdipiroozmand.dk/zh/articles/process-engineering-vs-life-cycle-assessment.html"/><id>https://mehdipiroozmand.dk/zh/articles/process-engineering-vs-life-cycle-assessment.html</id><published>2026-12-31T00:00:00+01:00</published><updated>2026-12-31T00:00:00+01:00</updated><category term="lca" label="生命周期评价"/><summary>两者各做什么，在哪里交汇，一套装置的物流表又怎样变成生命周期清单。</summary></entry>
+</feed>
