@@ -126,6 +126,9 @@ Languages: English https://mehdipiroozmand.dk/, Danish https://mehdipiroozmand.d
 
 ## Articles
 
+- [How to Use AI in Process Design](https://mehdipiroozmand.dk/articles/ai-in-process-design.html): What AI does well in process design, where it fails, and how to check it. With a tool: you against a surrogate model.
+- [Data Center Cooling: Where the Water and the Heat Go](https://mehdipiroozmand.dk/articles/data-center-cooling-water-heat.html): Every kilowatt-hour of a server leaves as heat. The balance shows how much water that evaporates, and how much heat a town can use.
+- [Digital Twin vs. Simulation: What Is the Difference?](https://mehdipiroozmand.dk/articles/digital-twin-vs-simulation.html): One fouling heat exchanger as a simulation, a digital shadow, and a digital twin: what each of them sees, and what only the twin can tell you.
 - [Process Engineering vs. Life Cycle Assessment (LCA)](https://mehdipiroozmand.dk/articles/process-engineering-vs-life-cycle-assessment.html): What each of them does, where they meet, and how the stream table of a plant becomes a life cycle inventory.
 
 ## Fields of expertise
